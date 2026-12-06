@@ -150,6 +150,8 @@ A sensitivity analysis compares the results with and without legal force, with t
 - [Run the Custom two-jurisdiction notebook in Google Colab](https://colab.research.google.com/github/narchondas/custom-ai-governance-regulatory-spectrum-v1-3/blob/main/notebooks/AI_Governance_Regulatory_Spectrum_Artefact_v1_3_Custom_Test.ipynb)
 - [Run the Custom single-jurisdiction notebook in Google Colab](https://colab.research.google.com/github/narchondas/regulatory-spectrum-custom-single-jurisdiction/blob/main/Regulatory_Spectrum_Custom_Single_Jurisdiction_v1_1.ipynb)
 
+<img width="1672" height="941" alt="The Regulatory Spectrum Infographic" src="https://github.com/user-attachments/assets/3c876a8e-2278-454a-8af6-09284a3cc31b" />
+
 
 [Back to the top](#publications)
 
