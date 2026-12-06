@@ -99,7 +99,8 @@ Following the reproducible EU corpus analysis, a separate Custom implementation 
 
 ## Open in Colab
 
-[Open the replication notebook in Google Colab](https://colab.research.google.com/drive/1g3W9HM54VAt0YzOB5Q0VjDz1R2MnFjGs?usp=sharing)
+- [Open the replication notebook in Google Colab](https://colab.research.google.com/drive/1g3W9HM54VAt0YzOB5Q0VjDz1R2MnFjGs?usp=sharing)
+- [Run the Custom single-jurisdiction notebook in Google Colab](https://colab.research.google.com/github/narchondas/regulatory-spectrum-custom-single-jurisdiction/blob/main/Regulatory_Spectrum_Custom_Single_Jurisdiction_v1_1.ipynb)
 
 
 <img width="1448" height="1086" alt="ChatGPT Image May 24, 2026, 10_58_33 PM (2)" src="https://github.com/user-attachments/assets/37ed8aa2-4011-475a-b8ba-aa9c09ebf31d" />
@@ -134,7 +135,11 @@ The paper explains the rules, assumptions and processing steps of the pipeline a
 
 ## Open in Colab
 
-[Run the sensitivity analysis in Google Colab](https://colab.research.google.com/github/narchondas/regulatory-spectrum-sensitivity-analysis/blob/main/notebook/Quick_reproduction_sensitivity_analysis_EU_v1_3.ipynb)
+- [Run the sensitivity analysis in Google Colab](https://colab.research.google.com/github/narchondas/regulatory-spectrum-sensitivity-analysis/blob/main/notebook/Quick_reproduction_sensitivity_analysis_EU_v1_3.ipynb)
+- [Run the EU replication notebook in Google Colab](https://colab.research.google.com/github/narchondas/eu-ai-governance-corpus-v1-3_Replication/blob/main/notebook/Artefact_EU_only_documents_1_Replication.ipynb)
+- [Run the EU–US comparative notebook in Google Colab](https://colab.research.google.com/github/narchondas/ai-governance-regulatory-spectrum-v1-3/blob/main/notebooks/Copy_of_AI_governance_regulatory_spectrum_artefact_v1_3_plus_Replication.ipynb)
+- [Run the Custom two-jurisdiction notebook in Google Colab](https://colab.research.google.com/github/narchondas/custom-ai-governance-regulatory-spectrum-v1-3/blob/main/notebooks/AI_Governance_Regulatory_Spectrum_Artefact_v1_3_Custom_Test.ipynb)
+- [Run the Custom single-jurisdiction notebook in Google Colab](https://colab.research.google.com/github/narchondas/regulatory-spectrum-custom-single-jurisdiction/blob/main/Regulatory_Spectrum_Custom_Single_Jurisdiction_v1_1.ipynb)
 
 
 [Back to the top](#publications)
