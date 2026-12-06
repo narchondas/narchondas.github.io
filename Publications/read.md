@@ -121,6 +121,15 @@ The tool is offered at two levels. A Python pipeline in Google Colab serves as t
 
 The paper explains the rules, assumptions and processing steps of the pipeline and reports a sensitivity analysis on four exemplar documents, one per category of instrument. The analysis tests how far the results depend on the legal-force multiplier and compares the tool with three large language models and with the web application.
 
+
+## Abstract
+
+AI governance is expressed through a fast-growing body of instruments, from binding regulations to strategies, guidelines and voluntary codes. The computational methods applied to AI policy so far map what these documents talk about and treat them as equivalent, irrespective of their legal force. This paper presents a reproducible dictionary-based tool, the Regulatory Spectrum, that positions AI governance instruments on the two dimensions that structure current debate: policy orientation, from citizen safeguards to innovation, and legal force, from voluntary to mandatory language. 
+
+Theoretically, the tool draws on the concept of legalisation to introduce a document-level legal-force multiplier, applied to mandatory language only, so that identical wording weighs more in a regulation than in a voluntary code. Methodologically, it builds on established computational text analysis, combining lemmatisation, four domain-specific vocabularies, and ratio-based scores normalised per 1,000 tokens. It is implemented in open notebooks for a single corpus (EU) and a two-jurisdiction corpus (EU-US), for replication and for new corpora, and in a lightweight web application for users without programming skills. 
+
+A sensitivity analysis compares the results with and without legal force, with three commercial large language models and with the web version, showing that removing legal force moves only the voluntary code document across the vertical axis and that the tested language models divide on that same document as well. The tool does not capture context, negation or regulatory effect. Its practical value lies in giving policymakers, researchers and AI companies a transparent, auditable and reusable reading of where AI governance instruments, and the jurisdictions adopting them, stand.
+
 **Keywords:** computational text analysis, natural language processing, AI governance, legal force, reproducibility
 
 **ORCID:** https://orcid.org/0009-0003-5941-4291
