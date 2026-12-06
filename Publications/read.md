@@ -91,6 +91,12 @@ The reproducible research material accompanying the article, comprising the anal
 
 [EU AI Governance Corpus Replication v1.3](https://github.com/narchondas/eu-ai-governance-corpus-v1-3_Replication)
 
+### Custom single-jurisdiction artefact
+
+Following the reproducible EU corpus analysis, a separate Custom implementation enables researchers to apply the same analytical framework to their own AI governance documents within any single jurisdiction.
+
+[Custom Regulatory Spectrum — Single-Jurisdiction Artefact](https://github.com/narchondas/regulatory-spectrum-custom-single-jurisdiction)
+
 ## Open in Colab
 
 [Open the replication notebook in Google Colab](https://colab.research.google.com/drive/1g3W9HM54VAt0YzOB5Q0VjDz1R2MnFjGs?usp=sharing)
@@ -123,7 +129,8 @@ The paper explains the rules, assumptions and processing steps of the pipeline a
 - [Sensitivity analysis replication material](https://github.com/narchondas/regulatory-spectrum-sensitivity-analysis)
 - [EU replication notebook and corpus](https://github.com/narchondas/eu-ai-governance-corpus-v1-3_Replication)
 - [EU and US notebook](https://github.com/narchondas/ai-governance-regulatory-spectrum-v1-3)
-- [Custom notebook for new corpora](https://github.com/narchondas/custom-ai-governance-regulatory-spectrum-v1-3)
+- [Custom notebook for new corpora — two-jurisdiction analysis](https://github.com/narchondas/custom-ai-governance-regulatory-spectrum-v1-3)
+- [Custom notebook for single-jurisdiction analysis](https://github.com/narchondas/regulatory-spectrum-custom-single-jurisdiction)
 
 ## Open in Colab
 
