@@ -11,7 +11,7 @@ Use the following links to navigate to the start of the sections
 
 # Exploring	an AI-driven	solution	for	analysing consultation results in the European Commission
 
-DG.O 2026 Proceedings - 27th Annual International Conference on Digital Government Research June 01-04, 2026, Omaha, Nebraska, U.S.A., forthcoming 2026
+DG.O 2026 Proceedings - 27th Annual International Conference on Digital Government Research June 01-04, 2026, Omaha, Nebraska, U.S.A., forthcoming 2027
 
 
 ## Abstract
@@ -39,7 +39,7 @@ The main output is a conceptual service design and requirements specification fo
 
 # Trends and patterns of EU AI governance: A text-mining-supported analysis
 
-Punto y Coma, special issue on AI innovation ecosystems, forthcoming 2026.
+Publication, forthcoming 2027.
 
 ## Overview
 
