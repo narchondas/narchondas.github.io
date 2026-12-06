@@ -6,6 +6,8 @@ Use the following links to navigate to the start of the sections
 
 [2. Trends and patterns of EU AI governance: A text-mining-supported analysis](#trends-and-patterns-of-eu-ai-governance-a-text-mining-supported-analysis)
 
+[3. The Regulatory Spectrum: design, implementation and sensitivity analysis of an NLP tool for mapping AI governance](#the-regulatory-spectrum-design-implementation-and-sensitivity-analysis-of-an-nlp-tool-for-mapping-ai-governance)
+
 
 # Exploring	an AI-driven	solution	for	analysing consultation results in the European Commission
 
@@ -95,6 +97,37 @@ The reproducible research material accompanying the article, comprising the anal
 
 
 <img width="1448" height="1086" alt="ChatGPT Image May 24, 2026, 10_58_33 PM (2)" src="https://github.com/user-attachments/assets/37ed8aa2-4011-475a-b8ba-aa9c09ebf31d" />
+
+
+[Back to the top](#publications)
+
+
+# The Regulatory Spectrum: design, implementation and sensitivity analysis of an NLP tool for mapping AI governance
+
+Manuscript in preparation, 2027.
+
+## Overview
+
+The paper presents the Regulatory Spectrum, a reproducible dictionary-based NLP tool that positions legislative, policy and strategy documents on AI along two axes: rights- and citizen-oriented safeguards versus innovation, and voluntary versus mandatory-binding orientation. Existing computational text analysis methods tend to treat all documents as equal regardless of their legal status. The tool addresses this through a document-level legal-force multiplier applied to the mandatory vocabulary, while every other term is counted equally.
+
+The tool is offered at two levels. A Python pipeline in Google Colab serves as the reference implementation, in a single-jurisdiction (EU) and a two-jurisdiction (EU and US) configuration, and can be rerun on the same corpus or applied to a new one. A web application provides a lighter version that runs in the browser without programming.
+
+The paper explains the rules, assumptions and processing steps of the pipeline and reports a sensitivity analysis on four exemplar documents, one per category of instrument. The analysis tests how far the results depend on the legal-force multiplier and compares the tool with three large language models and with the web application.
+
+**Keywords:** computational text analysis, natural language processing, AI governance, legal force, reproducibility
+
+**ORCID:** https://orcid.org/0009-0003-5941-4291
+
+## Repositories
+
+- [Sensitivity analysis replication material](https://github.com/narchondas/regulatory-spectrum-sensitivity-analysis)
+- [EU replication notebook and corpus](https://github.com/narchondas/eu-ai-governance-corpus-v1-3_Replication)
+- [EU and US notebook](https://github.com/narchondas/ai-governance-regulatory-spectrum-v1-3)
+- [Custom notebook for new corpora](https://github.com/narchondas/custom-ai-governance-regulatory-spectrum-v1-3)
+
+## Open in Colab
+
+[Run the sensitivity analysis in Google Colab](https://colab.research.google.com/github/narchondas/regulatory-spectrum-sensitivity-analysis/blob/main/notebook/Quick_reproduction_sensitivity_analysis_EU_v1_3.ipynb)
 
 
 [Back to the top](#publications)
