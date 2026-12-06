@@ -89,13 +89,13 @@ No word-level weights are applied. All vocabulary terms and phrases are counted 
 
 The reproducible research material accompanying the article, comprising the analytical notebook and the full corpus of eighteen documents, is available here:
 
-[EU AI Governance Corpus Replication v1.3](https://github.com/narchondas/eu-ai-governance-corpus-v1-3_Replication)
+[EU AI Governance Corpus Replication v1.3](https://github.com/narchondas/eu-ai-governance-corpus-v1-3_Replication) — [Zenodo DOI](https://doi.org/10.5281/zenodo.24893482)
 
 ### Custom single-jurisdiction artefact
 
 Following the reproducible EU corpus analysis, a separate Custom implementation enables researchers to apply the same analytical framework to their own AI governance documents within any single jurisdiction.
 
-[Custom Regulatory Spectrum — Single-Jurisdiction Artefact](https://github.com/narchondas/regulatory-spectrum-custom-single-jurisdiction)
+[Custom Regulatory Spectrum — Single-Jurisdiction Artefact](https://github.com/narchondas/regulatory-spectrum-custom-single-jurisdiction) — [Zenodo DOI](https://doi.org/10.5281/zenodo.24894365)
 
 ## Open in Colab
 
@@ -136,11 +136,11 @@ A sensitivity analysis compares the results with and without legal force, with t
 
 ## Repositories
 
-- [Sensitivity analysis replication material](https://github.com/narchondas/regulatory-spectrum-sensitivity-analysis)
-- [EU replication notebook and corpus](https://github.com/narchondas/eu-ai-governance-corpus-v1-3_Replication)
-- [EU and US notebook](https://github.com/narchondas/ai-governance-regulatory-spectrum-v1-3)
-- [Custom notebook for new corpora — two-jurisdiction analysis](https://github.com/narchondas/custom-ai-governance-regulatory-spectrum-v1-3)
-- [Custom notebook for single-jurisdiction analysis](https://github.com/narchondas/regulatory-spectrum-custom-single-jurisdiction)
+- [Sensitivity analysis replication material](https://github.com/narchondas/regulatory-spectrum-sensitivity-analysis) — [Zenodo DOI](https://doi.org/10.5281/zenodo.24894557)
+- [EU replication notebook and corpus](https://github.com/narchondas/eu-ai-governance-corpus-v1-3_Replication) — [Zenodo DOI](https://doi.org/10.5281/zenodo.24893482)
+- [EU and US notebook](https://github.com/narchondas/ai-governance-regulatory-spectrum-v1-3) — [Zenodo DOI](https://doi.org/10.5281/zenodo.24894006)
+- [Custom notebook for new corpora — two-jurisdiction analysis](https://github.com/narchondas/custom-ai-governance-regulatory-spectrum-v1-3) — [Zenodo DOI](https://doi.org/10.5281/zenodo.24894191)
+- [Custom notebook for single-jurisdiction analysis](https://github.com/narchondas/regulatory-spectrum-custom-single-jurisdiction) — [Zenodo DOI](https://doi.org/10.5281/zenodo.24894365)
 
 ## Open in Colab
 
